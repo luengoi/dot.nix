@@ -97,6 +97,10 @@ in
   programs.claude-code = {
     enable = true;
     settings = {
+      attribution = {
+        commit = "";
+        pr = "";
+      };
       theme = "dark";
       model = "opus";
       autoMemoryEnabled = false;
