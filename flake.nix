@@ -42,6 +42,7 @@
       karabiner-elements = ./modules/darwin/karabiner-elements.nix;
       proton-pass = ./modules/darwin/proton-pass.nix;
       proton-vpn = ./modules/darwin/proton-vpn.nix;
+      rex = ./modules/darwin/rex.nix;
     };
 
     darwinConfigurations.muthur = inputs.nix-darwin.lib.darwinSystem {

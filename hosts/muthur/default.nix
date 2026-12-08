@@ -7,6 +7,7 @@
     ../../modules/darwin/karabiner-elements.nix
     ../../modules/darwin/proton-pass.nix
     ../../modules/darwin/proton-vpn.nix
+    ../../modules/darwin/rex.nix
   ];
 
   fonts.packages = [
