@@ -6,6 +6,7 @@ let
       {
         name = "Default";
         selected = true;
+        virtual_hid_keyboard.keyboard_type_v2 = "ansi";
         complex_modifications.rules = [
           {
             description = "Caps Lock: Control with other keys, Escape when tapped";
